@@ -6,7 +6,7 @@ An unofficial, HACS-installable version of Home Assistant's ONVIF integration wi
 
 Some ONVIF camera firmwares reject SOAP requests that use generated XML namespace prefixes such as `ns0`, even when the namespace URI is correct. The compatibility client registers fixed ONVIF namespace prefixes before sending requests. The namespace URIs, authentication, operation parameters, and underlying library remain unchanged.
 
-The fix was tested with `onvif-zeep-async==4.3.0` against a JOOAN camera (firmware `JA-Q7GS_03.03.31.24`): service discovery, device information, capabilities, media profiles and RTSP URI requests succeeded. Full Home Assistant runtime, video and event behavior still need to be verified.
+The fix was tested with `onvif-zeep-async==4.3.0` against a JOOAN camera (firmware `JA-Q7GS_03.03.31.24`): service discovery, device information, capabilities, media profiles and RTSP URI requests succeeded. Home Assistant setup, live video and audio have since been verified. Version 1.0.1 uses `tev` for the events namespace, which the same firmware requires: direct `GetEventProperties` and `CreatePullPointSubscription` requests succeeded with `tev` and failed with `tdv`. Delivery of motion events in Home Assistant still needs to be verified.
 
 ## Compatibility
 

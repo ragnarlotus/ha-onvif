@@ -33,5 +33,5 @@
     "WSDiscovery==2.1.2"
   ],
   "issue_tracker": "https://github.com/ragnarlotus/ha-onvif/issues",
-  "version": "1.0.0"
+  "version": "1.0.1"
 }

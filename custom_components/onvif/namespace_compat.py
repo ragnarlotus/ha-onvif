@@ -14,7 +14,7 @@ _FIXED_NAMESPACES = {
     "tds": "http://www.onvif.org/ver10/device/wsdl",
     "trt": "http://www.onvif.org/ver10/media/wsdl",
     "tptz": "http://www.onvif.org/ver20/ptz/wsdl",
-    "tdv": "http://www.onvif.org/ver10/events/wsdl",
+    "tev": "http://www.onvif.org/ver10/events/wsdl",
     "timg": "http://www.onvif.org/ver20/imaging/wsdl",
     "tan": "http://www.onvif.org/ver20/analytics/wsdl",
     "tmd": "http://www.onvif.org/ver10/deviceIO/wsdl",
