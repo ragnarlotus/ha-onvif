@@ -41,6 +41,7 @@ from .const import (
 )
 from .event_manager import EventManager
 from .models import PTZ, Capabilities, DeviceInfo, Profile, Resolution, Video
+from .namespace_compat import apply_namespace_compatibility
 
 type ONVIFConfigEntry = ConfigEntry[ONVIFDevice]
 
@@ -691,6 +692,7 @@ def get_device(
     password: str | None,
 ) -> ONVIFCamera:
     """Get ONVIFCamera instance."""
+    apply_namespace_compatibility()
     return ONVIFCamera(
         host,
         port,
