@@ -1,0 +1,37 @@
+{
+  "domain": "onvif",
+  "name": "ONVIF",
+  "categories": [
+    "security_safety.cameras"
+  ],
+  "codeowners": [
+    "@ragnarlotus"
+  ],
+  "config_flow": true,
+  "connectivity": [
+    "network"
+  ],
+  "dependencies": [
+    "ffmpeg"
+  ],
+  "dhcp": [
+    {
+      "registered_devices": true
+    }
+  ],
+  "documentation": "https://github.com/ragnarlotus/ha-onvif",
+  "integration_type": "device",
+  "iot_class": "local_push",
+  "loggers": [
+    "onvif",
+    "wsdiscovery",
+    "zeep"
+  ],
+  "requirements": [
+    "onvif-zeep-async==4.3.0",
+    "onvif_parsers==3.3.1",
+    "WSDiscovery==2.1.2"
+  ],
+  "issue_tracker": "https://github.com/ragnarlotus/ha-onvif/issues",
+  "version": "1.0.0"
+}
